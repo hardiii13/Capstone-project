@@ -2,10 +2,10 @@ terraform {
   required_version = ">= 1.5.0"
 
   backend "s3" {
-    bucket         = "s3-bucket-123990"
+    bucket         = "s3-bucket-570016"
     key            = "global/devops-accelerator/terraform.tfstate"
     region         = "us-east-1"
-    dynamodb_table = "dynamodbtable-123990"
+    dynamodb_table = "dynamodb-570016"
     encrypt        = true
   }
 }
